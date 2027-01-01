@@ -85,7 +85,7 @@ You can imagine each hash algorithm (such as MD5 or SHA2) as their own little bl
 
 2) The second important property is that while you can easily go from "hello" to the digest, it is nearly impossible to go from the digest back to "hello" - the hash function is one-way.
 
-3) Next, a small change in input should lead to a large change in output - this means that the output digest should not be easily predictable from the input plaintext without actually hashing it. This third propery is called the "avalance effect".
+3) Next, a small change in input should lead to a large change in output - this means that the output digest should not be easily predictable from the input plaintext without actually hashing it. This third propery is called the "avalanche effect".
 
 4) Finally: Uniform distribution / collision resistance / uniqueness - like a fingerprint
 
